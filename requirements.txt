@@ -1,0 +1,5 @@
+yfinance>=1.2
+pandas>=2.3
+numpy>=2.0
+matplotlib>=3.9
+jupyterlab>=4.5
